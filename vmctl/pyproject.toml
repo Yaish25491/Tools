@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-vmctl"
+version = "0.1.0"
+description = "Simple vCenter VM control by name or IP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pyvmomi>=8.0.3,<10"]
+
+[project.scripts]
+vmctl = "vmctl:main"
+
+[tool.setuptools]
+py-modules = ["vmctl"]
